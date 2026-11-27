@@ -23,7 +23,7 @@ Project Summary <img width="1200" height="600" alt="image" src="https://github.c
 
 - [Project Overview](#project-overview)            
 - [Business Problem](#business-problem)
-- [Architecture](#architecture)
+- [Architecture](#architecture)    
 - [Dataset](#dataset)
 - [ETL Pipeline](#etl-pipeline)
 - [SQL Analysis](#sql-analysis)
