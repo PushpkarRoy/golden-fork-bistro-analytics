@@ -299,7 +299,7 @@ python etl-pipeline/master_etl.py
 - **Cloud data engineering** with AWS S3 and RDS
 - **Relational database design** with primary and foreign keys
 - **SQL analysis** and **Python EDA**
-- **Dashboard design and storytelling** in Power BI
+- **Dashboard design and storytelling** in Power BI 
 - **Professional documentation:** HLA, HLD and README
 
 ---
