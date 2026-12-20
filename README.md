@@ -304,7 +304,7 @@ python etl-pipeline/master_etl.py
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author 
 
 **Pushpkar Roy**
 
